@@ -1,0 +1,26 @@
+{
+  "name": "integrador-4-2do-cuatri",
+  "version": "1.0.0",
+  "description": "Ejemplos introductorios de TypeScript para el trabajo práctico integrador",
+  "main": "dist/01-que-es-typescript.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "test": "npm run check",
+    "demo:tema-1": "tsx src/01-que-es-typescript.ts",
+    "demo:tema-2": "tsx src/02-crear-y-ejecutar.ts",
+    "demo:tema-3": "tsx src/03-tipos-basicos.ts",
+    "demo:tema-4": "tsx src/04-funciones.ts",
+    "demo:tema-5": "tsx src/05-interfaces-y-type.ts",
+    "demo:tema-6": "tsx src/06-enums-y-literales.ts",
+    "demo": "npm run demo:tema-1 && npm run demo:tema-2 && npm run demo:tema-3 && npm run demo:tema-4 && npm run demo:tema-5 && npm run demo:tema-6"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
