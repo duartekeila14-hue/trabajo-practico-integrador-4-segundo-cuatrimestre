@@ -65,21 +65,4 @@ Ejemplo relacionado: [src/05-interfaces-y-type.ts](src/05-interfaces-y-type.ts).
 - **¿En qué se parecen y en qué se diferencian?** Ambos expresan un conjunto acotado de opciones. Los literales son tipos comprobados durante el desarrollo y se eliminan al compilar; un `enum` también crea una estructura disponible en tiempo de ejecución.
 - **¿En qué situaciones se puede usar cada uno?** Una unión de literales es adecuada para opciones pequeñas y simples, sobre todo cuando los valores se transmiten como cadenas. Un `enum` puede ser útil si se necesita una agrupación con nombre y una referencia en tiempo de ejecución. La elección depende de la representación requerida y de las convenciones del proyecto.
 
-Ejemplo relacionado: [src/06-enums-y-literales.ts](src/06-enums-y-literales.ts).
-
-## Fuentes consultadas
-
-Fuentes oficiales consultadas el 26 de noviembre de 2026:
-
-- [TypeScript: página oficial](https://www.typescriptlang.org/)
-- [TypeScript: descarga e instalación](https://www.typescriptlang.org/download/)
-- [Handbook: TypeScript para principiantes](https://www.typescriptlang.org/docs/handbook/typescript-from-scratch.html)
-- [Handbook: tipos cotidianos](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
-- [Handbook: funciones](https://www.typescriptlang.org/docs/handbook/2/functions.html)
-- [Handbook: tipos de objetos](https://www.typescriptlang.org/docs/handbook/2/objects.html)
-- [Handbook: enums](https://www.typescriptlang.org/docs/handbook/enums.html)
-- [Referencia de `tsconfig.json`](https://www.typescriptlang.org/tsconfig/)
-- [Node.js: ejecución de TypeScript](https://nodejs.org/api/typescript.html)
-- [npm: paquete TypeScript](https://www.npmjs.com/package/typescript)
-- [tsx: documentación del ejecutor](https://tsx.is/)
 
